@@ -1,0 +1,24 @@
+{
+  "name": "wineedu",
+  "version": "1.0.0",
+  "description": "App to learn more about wine",
+  "main": "index.js",
+"scripts": {
+  "start": "node server.js",
+  "dev": "node --watch server.js"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Erlyo/WineEdu.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Erlyo/WineEdu/issues"
+  },
+  "homepage": "https://github.com/Erlyo/WineEdu#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
