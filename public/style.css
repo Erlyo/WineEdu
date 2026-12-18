@@ -1,10 +1,71 @@
+/* Colours: Based on Japanese colour theory -  Sanzo Wada, A Dictionary of Color Combinations, no. 290 */
+:root {
+	--vistoris-lake: #6d4145;
+	--lincoln-green: #555832;
+	--pale-lemon-yellow: #ffefae;
+	--cobalt-green: #96d1aa;
+}
+
 body {
-	font-family: system-ui, sans-serif;
+	margin: 0;
+	padding: 32px 16px;
+	background-color: var(--pale-lemon-yellow);
+	color: var(--lincoln-green);
+	font-family: Georgia, 'Times New Roman', serif;
+}
+
+header,
+main {
 	max-width: 600px;
-	margin: 40px auto;
-	padding: 0 16px;
+	margin: 0 auto;
 }
 
 h1 {
-	color: #2b6cb0;
+	color: var(--vistoris-lake);
+	letter-spacing: 0.05em;
+	font-weight: bold;
+}
+
+#map svg {
+	width: 100%;
+	height: auto;
+}
+
+.region {
+	fill: var(--cobalt-green);
+	stroke: var(--pale-lemon-yellow);
+	stroke-width: 1.5;
+	cursor: pointer;
+	transform-box: fill-box;
+	transform-origin: center;
+	transition:
+		fill 0.2s,
+		transform 0.2s;
+}
+
+.region:hover {
+	fill: var(--vistoris-lake);
+	transform: scale(1.15);
+}
+
+.label {
+	font-size: 10px;
+	font-weight: 700;
+	fill: var(--lincoln-green);
+	text-anchor: middle;
+	dominant-baseline: central;
+	stroke: var(--pale-lemon-yellow);
+	stroke-width: 2.5px;
+	stroke-linejoin: round;
+	paint-order: stroke;
+	pointer-events: none;
+	transition:
+		font-size 0.2s,
+		fill 0.2s;
+}
+
+.label.active {
+	font-size: 14px;
+	fill: var(--pale-lemon-yellow);
+	stroke: var(--vistoris-lake);
 }
