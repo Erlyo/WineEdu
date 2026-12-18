@@ -1,14 +1,123 @@
 {
-  "piedmont": {
-    "grapes": ["Nebbiolo", "Barbera", "Dolcetto", "Moscato"],
-    "wines": ["Barolo", "Barbaresco", "Moscato d'Asti"]
-  },
-  "tuscany": {
-    "grapes": ["Sangiovese", "Vernaccia"],
-    "wines": ["Chianti Classico", "Brunello di Montalcino", "Vino Nobile di Montepulciano"]
-  },
-  "veneto": {
-    "grapes": ["Corvina", "Garganega", "Glera"],
-    "wines": ["Amarone della Valpolicella", "Soave", "Prosecco"]
-  }
+	"aosta-valley": {
+		"grapes": ["Petit Rouge", "Fumin", "Prié Blanc"],
+		"wines": ["Torrette", "Blanc de Morgex et de La Salle"]
+	},
+	"piedmont": {
+		"grapes": ["Nebbiolo", "Barbera", "Dolcetto", "Moscato"],
+		"wines": ["Barolo", "Barbaresco", "Moscato d'Asti"]
+	},
+	"liguria": {
+		"grapes": ["Vermentino", "Pigato", "Rossese", "Bosco"],
+		"wines": [
+			"Cinque Terre",
+			"Rossese di Dolceacqua",
+			"Cinque Terre Sciacchetrà"
+		]
+	},
+	"lombardy": {
+		"grapes": ["Nebbiolo", "Chardonnay", "Pinot Nero", "Croatina"],
+		"wines": ["Franciacorta", "Valtellina Superiore", "Sforzato di Valtellina"]
+	},
+	"trentino-alto-adige": {
+		"grapes": [
+			"Lagrein",
+			"Schiava",
+			"Teroldego",
+			"Gewürztraminer",
+			"Pinot Grigio"
+		],
+		"wines": ["Teroldego Rotaliano", "Trento", "Santa Maddalena"]
+	},
+	"veneto": {
+		"grapes": ["Corvina", "Garganega", "Glera"],
+		"wines": ["Amarone della Valpolicella", "Soave", "Prosecco"]
+	},
+	"friuli-venezia-giulia": {
+		"grapes": [
+			"Friulano",
+			"Ribolla Gialla",
+			"Pinot Grigio",
+			"Refosco dal Peduncolo Rosso"
+		],
+		"wines": ["Collio", "Friuli Colli Orientali", "Ramandolo"]
+	},
+	"emilia-romagna": {
+		"grapes": ["Lambrusco", "Sangiovese", "Albana", "Pignoletto"],
+		"wines": ["Lambrusco di Sorbara", "Romagna Sangiovese", "Romagna Albana"]
+	},
+	"tuscany": {
+		"grapes": ["Sangiovese", "Vernaccia"],
+		"wines": [
+			"Chianti Classico",
+			"Brunello di Montalcino",
+			"Vino Nobile di Montepulciano"
+		]
+	},
+	"umbria": {
+		"grapes": ["Sagrantino", "Grechetto", "Sangiovese"],
+		"wines": ["Montefalco Sagrantino", "Orvieto", "Torgiano Rosso Riserva"]
+	},
+	"marche": {
+		"grapes": ["Verdicchio", "Montepulciano", "Pecorino"],
+		"wines": [
+			"Verdicchio dei Castelli di Jesi",
+			"Rosso Conero",
+			"Offida Pecorino"
+		]
+	},
+	"lazio": {
+		"grapes": ["Cesanese", "Malvasia", "Trebbiano"],
+		"wines": [
+			"Frascati",
+			"Cesanese del Piglio",
+			"Est! Est!! Est!!! di Montefiascone"
+		]
+	},
+	"abruzzo": {
+		"grapes": ["Montepulciano", "Trebbiano", "Pecorino"],
+		"wines": [
+			"Montepulciano d'Abruzzo",
+			"Trebbiano d'Abruzzo",
+			"Cerasuolo d'Abruzzo"
+		]
+	},
+	"molise": {
+		"grapes": ["Tintilia", "Montepulciano"],
+		"wines": ["Tintilia del Molise", "Biferno"]
+	},
+	"campania": {
+		"grapes": ["Aglianico", "Fiano", "Greco", "Falanghina"],
+		"wines": ["Taurasi", "Fiano di Avellino", "Greco di Tufo"]
+	},
+	"puglia": {
+		"grapes": ["Primitivo", "Negroamaro", "Nero di Troia"],
+		"wines": ["Primitivo di Manduria", "Salice Salentino", "Castel del Monte"]
+	},
+	"basilicata": {
+		"grapes": ["Aglianico"],
+		"wines": ["Aglianico del Vulture"]
+	},
+	"calabria": {
+		"grapes": ["Gaglioppo", "Greco Bianco", "Magliocco"],
+		"wines": ["Cirò", "Greco di Bianco"]
+	},
+	"sicily": {
+		"grapes": [
+			"Nero d'Avola",
+			"Nerello Mascalese",
+			"Grillo",
+			"Carricante",
+			"Frappato"
+		],
+		"wines": ["Etna Rosso", "Etna Bianco", "Cerasuolo di Vittoria", "Marsala"]
+	},
+	"sardinia": {
+		"grapes": ["Cannonau", "Vermentino", "Carignano"],
+		"wines": [
+			"Cannonau di Sardegna",
+			"Vermentino di Gallura",
+			"Carignano del Sulcis"
+		]
+	}
 }
