@@ -69,3 +69,17 @@ h1 {
 	fill: var(--pale-lemon-yellow);
 	stroke: var(--vistoris-lake);
 }
+
+#tooltip {
+	position: fixed;
+	pointer-events: none;
+	max-width: 260px;
+	padding: 10px 14px;
+	border-radius: 4px;
+	background-color: var(--vistoris-lake);
+	color: var(--pale-lemon-yellow);
+}
+
+#tooltip p {
+	margin: 6px 0 0;
+}

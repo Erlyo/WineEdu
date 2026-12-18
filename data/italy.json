@@ -1,0 +1,14 @@
+{
+  "piedmont": {
+    "grapes": ["Nebbiolo", "Barbera", "Dolcetto", "Moscato"],
+    "wines": ["Barolo", "Barbaresco", "Moscato d'Asti"]
+  },
+  "tuscany": {
+    "grapes": ["Sangiovese", "Vernaccia"],
+    "wines": ["Chianti Classico", "Brunello di Montalcino", "Vino Nobile di Montepulciano"]
+  },
+  "veneto": {
+    "grapes": ["Corvina", "Garganega", "Glera"],
+    "wines": ["Amarone della Valpolicella", "Soave", "Prosecco"]
+  }
+}
